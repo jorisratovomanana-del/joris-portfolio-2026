@@ -1,0 +1,153 @@
+.navigation{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-bottom: solid 1px;
+    border-color: rgb(229,231, 235);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 5px;
+    -webkit-backdrop-filter: blur(15px);
+    padding: 0 5px;
+}
+body{
+    background-color: whitesmoke;
+    padding: 0;
+    margin: 0;
+}
+.nom{
+    flex: 2;
+    text-align: center;
+    font-family: 'inter', sans-serif;
+    letter-spacing: 1.3px;
+    font-weight: 600;
+    font-size: 12px;
+}
+nav{
+    flex: 2;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    font-family: 'inter', sans-serif;
+    font-size: 11px;
+    font-weight: 50;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+html{
+    scroll-behavior: smooth;
+}
+.jojo{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+img{
+    width: 450px;
+    border-radius: 20px;
+}
+h1{
+    font-size: 50px;
+    font-weight: 1000;
+    font-family: 'Manrope', sans-serif;
+}
+.intro{
+     font-family: 'inter', sans-serif;
+}
+.str{
+    color: #F97316;
+}
+h2{
+    font-weight: 700;
+    font-family: 'Manrope', sans-serif;
+}
+.parcours,.xp{
+    font-family: 'inter', sans-serif;
+    display: flex;
+    justify-content: baseline;
+    flex-direction: column;
+    flex: 2;
+}
+#p{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 50px;
+}
+.text{
+    margin: 20px;
+    font-size: 20pxpx;
+}
+i { font-size: 40px; color: #25D366; }
+.fa-instagram { 
+    color: #E4405F; 
+}
+.fa-facebook { 
+    color: #1877F2; 
+}
+.fa-envelope { 
+    color: #EA4335; }
+.fa-google { 
+    color: #EA4335; 
+
+}
+#comp{
+    font-family: 'inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 50px;
+}
+#pro{
+    font-family: 'inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#ci{
+    font-family: 'inter', sans-serif;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+#contact{
+    font-family: 'inter', sans-serif;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    gap: 10px;
+}
+.cont{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:5px;
+}
+.com{
+    width: 100px;
+    border: 2px solid black;
+    text-align: center;
+    border-radius: 20px;
+    color: white;
+    background-color: black;
+}
+#img{
+    width: 700px;
+}
